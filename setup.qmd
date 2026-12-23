@@ -23,7 +23,7 @@ To set up your own laptop for coding, start here:
 5. Install [VS Code](/Setup/vs_code_setup.qmd)
 6. Create a GitHub account and install GitHub Desktop (steps 1–3 of [Git & GitHub](/Setup/git_github_setup.qmd))
 7. [Set up your workspace](/Setup/workspace_setup.qmd). One command installs Python, every course package and Quarto. You don't need to install Python, the packages or Quarto any other way.
-8. Set up [your AI tutor](/Setup/copilot_setup.qmd) (Codex or Claude)
+8. Set up [your AI tutor](/Setup/copilot_setup.qmd) (Codex)
 
 You will need to use SQL in Week 6:
 
@@ -35,7 +35,7 @@ You will need to use GitHub from Week 8 on:
 
 Using AI?
 
->Your workspace comes with an AI tutor that runs in Codex (free with your BYU-I ChatGPT account) or Claude. It coaches you instead of handing you answers, and it follows the course's AI policy: no AI on Competency Quizzes (🔴), targeted help on Core Tasks (🟡), and a full partner on Stretch Tasks (🟢).
+>Your workspace comes with an AI tutor that runs in Codex (free with your BYU-I ChatGPT account). It coaches you instead of handing you answers, and it follows the course's AI policy: no AI on Competency Quizzes (🔴), targeted help on Core Tasks (🟡), and a full partner on Stretch Tasks (🟢).
 
 Set it up in step 8 above: [your AI tutor](/Setup/copilot_setup.qmd).
 

@@ -87,4 +87,4 @@ Charts made with lets-plot show up in the HTML file but not yet in the PDF. Subm
 
 ### Next
 
-Set up [your AI tutor (Codex or Claude)](/Setup/copilot_setup.qmd).
+Set up [your AI tutor (Codex)](/Setup/copilot_setup.qmd).

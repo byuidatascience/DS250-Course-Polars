@@ -160,7 +160,7 @@ website:
         - text: "SQL"
           file: Setup/sql_setup.qmd
         - text: "---"
-        - text: "AI tutor (Codex or Claude)"
+        - text: "AI tutor (Codex)"
           file: Setup/copilot_setup.qmd
         - text: "---"
 

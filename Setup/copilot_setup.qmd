@@ -1,8 +1,8 @@
 ---
-title: "Your AI tutor (Codex or Claude)"
+title: "Your AI tutor (Codex)"
 ---
 
-Your [DS 250 workspace](/Setup/workspace_setup.qmd) comes with an AI tutor that already knows the course. Its instructions live in the workspace's `AGENTS.md` file. Codex and Claude both read that file on their own when you open your workspace folder, so there is nothing to copy or paste.
+Your [DS 250 workspace](/Setup/workspace_setup.qmd) comes with an AI tutor that already knows the course. Its instructions live in the workspace's `AGENTS.md` file. Codex reads that file on its own when you open your workspace folder, so there is nothing to copy or paste.
 
 ### How the tutor helps
 
@@ -27,9 +27,9 @@ The tutor follows the course's AI policy:
 
 Your syllabus has the full policy, including how to cite the AI help you use.
 
-### Option 1: Codex (the default, free)
+### Set up Codex (free)
 
-Codex comes with your BYU-I ChatGPT account, so it costs you nothing.
+Codex comes with your BYU-I ChatGPT account, so it costs you nothing. The task pages call it "CES Codex". It is the only AI tool allowed on Core Tasks.
 
 1. In VS Code, install the [Codex extension](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt) from OpenAI.
 2. Open your workspace folder, then open Codex from its icon in the sidebar.
@@ -39,13 +39,3 @@ Codex comes with your BYU-I ChatGPT account, so it costs you nothing.
 OpenAI's guide: [Codex IDE extension](https://developers.openai.com/codex/ide).
 
 If your BYU-I ChatGPT account doesn't include Codex (for example, you get an "Unauthorized" error), ask in the class Slack.
-
-### Option 2: Claude
-
-If you already have a paid Claude plan, you can use Claude instead. It reads the same `AGENTS.md`, so the tutor works the same way.
-
-1. In VS Code, install the [Claude Code extension](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code).
-2. Open your workspace folder, then click the Claude icon at the top right of an open file.
-3. Sign in with your Claude account.
-
-Anthropic's guide: [Use Claude Code in VS Code](https://code.claude.com/docs/en/vs-code).
