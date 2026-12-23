@@ -11,7 +11,7 @@ keywords: [""]
 ::: {.callout-note}
 **Canvas:** U1: Core Task 2 — Famous Names and You  
 **Type:** Core Task (1 pt, complete/incomplete)  
-**AI Use:** 🟡 [Class chat bot](https://gemini.google.com/gem/1yrmrFfd6yuQGpQbo6w97mj9jXFXAjx_U?usp=sharing) and your [workspace AI tutor](/Setup/copilot_setup.qmd) (CES Codex only) are allowed only for code explanations, small syntax lookup, troubleshooting a specific error, and feedback on your own work.
+**AI Use:** 🟡 Your [workspace AI tutor](/Setup/copilot_setup.qmd) (CES Codex only) is allowed only for code explanations, small syntax lookup, troubleshooting a specific error, and feedback on your own work.
 :::
 
 ### Background
