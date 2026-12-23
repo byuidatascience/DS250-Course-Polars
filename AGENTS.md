@@ -61,7 +61,7 @@ DS250-Course-Polars/
 └── handoff/                      # Local clone of the handoff convention repo (gitignored)
 ```
 
-Quarto `project.render` in `_quarto.yml` includes `"*.qmd"` and excludes `Templates/`, `Data/`, `Images/`, and the `Archive/` subfolders under `Projects/`, `Setup/`, `Workbooks/`. Rendered outputs (`_site/`, `.quarto/`, `*.html`, `*.ipynb`) are **build artifacts** — gitignored, produced by CI, never hand-edited or committed.
+Quarto `project.render` in `_quarto.yml` includes `"*.qmd"` and excludes `Templates/`, `Data/`, `Images/`, `sandbox/`, and the `Archive/` subfolders under `Projects/`, `Setup/`, `Workbooks/`. Rendered outputs (`_site/`, `.quarto/`, `*.html`, `*.ipynb`) are **build artifacts** — gitignored, produced by CI, never hand-edited or committed.
 
 ## Working Style
 
