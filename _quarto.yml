@@ -4,6 +4,7 @@ project:
     - "!/Templates"
     - "!/Data"
     - "!/Images"
+    - "!/sandbox"
     - "!/Projects/Archive"
     - "!/Setup/Archive"
     - "!/Workbooks/Archive"
