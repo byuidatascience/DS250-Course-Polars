@@ -1,47 +1,17 @@
 ---
-title: "Quarto for Data Science"
-date: 2020-05-01T11:02:05+06:00
-lastmod: 2020-09-15T10:42:26+06:00
-weight: 7
-draft: false
-# search related keywords
-keywords: [""]
+title: "Install Quarto"
 ---
 
+::: {.callout-important}
+## This page has moved
 
-### Quarto 
+You no longer install Quarto on its own. Your DS 250 workspace installs Quarto with one command, and you render your projects with `uv run quarto render`.
 
-```{=html}
-<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/1157612/sp/115761200/embedIframeJs/uiconf_id/41338032/partner_id/1157612?iframeembed=true&playerId=kaltura_player&entry_id=1_2kwgff7s&flashvars[localizationCode]=en&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=1_c9h26hzk" width="608" height="402" allowfullscreen webkitallowfullscreen mozAllowFullScreen allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-downloads allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="W01 - Install Quarto"></iframe>
-```
+Go to [Set up your workspace](/Setup/workspace_setup.qmd).
+:::
 
-Quarto is an open-source scientific and technical publishing system built on [Pandoc](https://pandoc.org/). You can create dynamic content with [Python](https://quarto.org/docs/computations/python.html), [R](https://quarto.org/docs/computations/r.html), [Julia](https://quarto.org/docs/computations/julia.html), and [Observable](https://quarto.org/docs/computations/ojs.html).
+### What is Quarto?
 
-We use this perfect union of Jupyter Notebooks and RMarkdown for reporting on our projects. It leverages Markdown and Python code chunks to create dynamic HTML content.
+Quarto is an open-source publishing system built on [Pandoc](https://pandoc.org/). We use it for project reports: you write text in Markdown and code in Python chunks, and Quarto turns the `.qmd` file into an HTML page (or a PDF).
 
-
-### Markdown
-
-Markdown is a plain text formatting syntax aimed at making writing more accessible. The philosophy behind Markdown is that plain text documents should be readable without tags making a mess, but there should still be ways to add text modifiers like lists, bold, italics, etc. It is an alternative to WYSIWYG (what you see is what you get) editors, which use rich text that later gets converted to proper HTML.
-
-
-### Quarto Basics
-
-You will need to install the `Quarto CLI` **and** install the VS Code Quarto Extension. (more on this in the VS Code setup section)
-
-1. Install [Quarto CLI](https://quarto.org/docs/get-started/)
-1. Download the class [instructional template](/Templates/ds250_project_template.qmd). Open it in VS Code and press the `Preview` button. It should produce a HTML file with a `Lets-Plot Chart` and a `data table`. (If it errors, it may be missing some libraries. Go back to the python library setup.)
-
-   ```{=html}
-   <iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/1157612/sp/115761200/embedIframeJs/uiconf_id/41338032/partner_id/1157612?iframeembed=true&playerId=kaltura_player&entry_id=1_g27qjdxx&flashvars[localizationCode]=en&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=1_hxreaxti" width="608" height="402" allowfullscreen webkitallowfullscreen mozAllowFullScreen allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-downloads allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="W01 - Quarto Template Intro"></iframe>
-   ```
-
-1. If you still can not `Preview` your `.qmd` template file. Run `quarto check` in your `Terminal` section of VS Code and copy paste the ouput in a DM to your teacher or TA.
-
-   ```{=html}
-   <iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/1157612/sp/115761200/embedIframeJs/uiconf_id/41338032/partner_id/1157612?iframeembed=true&playerId=kaltura_player&entry_id=1_9y6jv0tb&flashvars[localizationCode]=en&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=1_xyuzpp6t" width="608" height="402" allowfullscreen webkitallowfullscreen mozAllowFullScreen allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-downloads allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="W01 - Preview Quarto File"></iframe>
-   ```
-
-
-### Quarto Preview Tip
-When clicking on the Preview Icon ![](/images/quarto_preview_icon.png){width=50} in the top right of your `.qmd` file, some students experience the `preview` rendering their entire course website. If this is the case, you can fix it by only opening the `project.qmd` file you are working on in VS-Code instead of opening the entire course folder.
+[Markdown](https://quarto.org/docs/authoring/markdown-basics.html) is plain text with a few marks for formatting (headings, lists, **bold**, *italics*), so your file stays readable while you write it.

@@ -22,7 +22,7 @@ Use the link below to download and install the latest version of VS Code:
 
 ### Install VS Code Extensions
 
-Use these links to install the VS Code Extensions. Note: ***DO NOT*** install python when you install the `python extension`. You will install python from a different source in the next step.
+Use these links to install the VS Code Extensions. Note: ***DO NOT*** install python when you install the `python extension`. Your [DS 250 workspace](/Setup/workspace_setup.qmd) installs Python for you.
 
 - [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
 - [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)
@@ -36,5 +36,5 @@ Use these links to install the VS Code Extensions. Note: ***DO NOT*** install py
 [VS Code](/Course%20Materials/vs_code.qmd)
 
 
-### Continue to Install Quarto
-[Python Libraries](/Setup/python_lib.qmd)
+### Continue to Set up your workspace
+[Set up your workspace](/Setup/workspace_setup.qmd)

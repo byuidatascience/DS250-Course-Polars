@@ -142,23 +142,17 @@ website:
         - text: "Setup"
           file: setup.qmd
         - text: "---"
+        - text: "Set up your workspace"
+          file: Setup/workspace_setup.qmd
+        - text: "---"
         - text: "AWS VM (Optional)"
           file: Setup/aws_setup.qmd
         - text: "---"
         - text: "Slack"
           file: Setup/slack_setup.qmd
         - text: "---"
-        - text: "Python"
-          file: Setup/python_setup.qmd
-        - text: "---"
         - text: "VS Code"
           file: Setup/vs_code_setup.qmd
-        - text: "---"
-        - text: "Python Libraries"
-          file: Setup/python_lib.qmd
-        - text: "---"
-        - text: "Quarto"
-          file: Setup/quarto_setup.qmd
         - text: "---"
         - text: "Git and Github"
           file: Setup/git_github_setup.qmd
@@ -166,7 +160,7 @@ website:
         - text: "SQL"
           file: Setup/sql_setup.qmd
         - text: "---"
-        - text: "Copilot"
+        - text: "AI tutor (Codex or Claude)"
           file: Setup/copilot_setup.qmd
         - text: "---"
 
